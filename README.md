@@ -88,7 +88,7 @@ The Scheduled Query configuration was prepared and validated. However, automatic
 
 ## Author
 
-**Denys Geanina Doros Curti**
+**Denys Doros**
 
 Data Analytics Student
 IT Academy – Barcelona Activa
